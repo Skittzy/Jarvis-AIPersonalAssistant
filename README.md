@@ -6,6 +6,12 @@ This project was created as a portfolio piece to demonstrate both back-end and f
 
 ---
 
+## 🎥 Demo
+
+![Demo Showcase](docs/JarvisAIPersonalAssistentShowcase.gif)  
+
+---
+
 ## 🚀 Features
 - Natural conversation with Jarvis (chat + audio response)
 - Dynamic task manager (add, mark complete, delete)
@@ -78,12 +84,6 @@ Jarvis-WebDesignProject/
     ```
     The app will be available at:  
     👉 http://127.0.0.1:5000/
-
----
-
-## 🎥 Demo
-
-![Demo Showcase](docs/JarvisAIPersonalAssistentShowcase.gif)  
 
 ---
 
